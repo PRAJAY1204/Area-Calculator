@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var choice = prompt("Welcome to the area calculator\nPlease enter your choice\n1.Area of a rectangle\n2.Area of a square\n3.Area of a circle\n4.Area of a parligam")
+        if (choice == '1'){
+            var l = prompt("Enter the length")
+            var b = prompt("Enter the breadth")
+            var result = Number(1)*Number(2)
+            alert("The area is " + result)
+
+        }
+        if (choice == '2'){
+            var h = prompt("Enter the Height")
+            var b = prompt("Enter the breadth")
+            var result = Number(h)*Number(b)
+            alert("The area is " + result)
+        }
+        if (choice == '3'){
+            var radius = prompt("Enter the raduis")
+            var result = 3.14*Number(radius)*Number(radius)
+            alert("The area is " + result)
+        }
+        if (choice == '4'){
+            var h = prompt("Enter the height")
+            var cb = prompt("Enter the corresponding bace")
+            var result=Number(h)*Number(cb)
+            alert("The area is " +result)
+        
+        }
+    </script>
+</body>
+</html>
